@@ -1,1 +1,1 @@
-Questions or suggestions? *Join our [discord](https://discord.gg/vZ24h6UWuy).*
+Questions or suggestions? *Join the [discord](https://discord.gg/vZ24h6UWuy).*
