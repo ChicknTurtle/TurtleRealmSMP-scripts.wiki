@@ -1,0 +1,1 @@
+There are many custom items created with nbt and a resource pack, with extra functionality using Skript
