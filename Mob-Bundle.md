@@ -12,6 +12,6 @@ Can pick up and transport certain mobs, as well as be used as a normal bundle.
 **Mobs that can be picked up:** allay, armadillo, bat, bee, cat, chicken, cow, dolphin, fox, frog, goat, mooshroom, ocelot, panda, parrot, pig, polar bear, rabbit, sheep, strider, villager, wolf  
 **Mobs that can only be picked up when a baby:** camel, donkey, hoglin, horse, mule, sniffer, turtle
 
-Required for the advancement: Kidnapping
+**Related Advancements:** Kidnapping
 
 
