@@ -4,7 +4,7 @@ Mob Bundle
 <img src="https://github.com/user-attachments/assets/b41e58c7-1df2-4e94-8d89-8f9ebec968fa" width="100" />
 
 ## Obtaining
-Crafting: 2x string, 6x [ravager hide](https://github.com/ChicknTurtle/TurtleRealmSMP-scripts/wiki/Ravager-Hide)  
+Crafting: 2x String, 6x [Ravager Hide](https://github.com/ChicknTurtle/TurtleRealmSMP-scripts/wiki/Ravager-Hide)  
 <img src="https://github.com/user-attachments/assets/36d8bd85-68f8-4c42-92f7-98b9940555c7" width="300" />
 
 ## Usage
