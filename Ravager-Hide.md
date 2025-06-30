@@ -6,6 +6,6 @@ Ravager Hide
 ## Obtaining
 Dropped by [ravagers](https://minecraft.wiki/w/Ravager) (1-2). Affected by looting (max 3)
 ## Usage
-Crafting ingredient for: Mob Bundle  
+Crafting ingredient for: [Mob Bundle](https://github.com/ChicknTurtle/TurtleRealmSMP-scripts/wiki/Mob-Bundle)  
 <img src="https://github.com/user-attachments/assets/36d8bd85-68f8-4c42-92f7-98b9940555c7" width="300" />
 
