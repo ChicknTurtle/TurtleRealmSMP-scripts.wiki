@@ -3,7 +3,7 @@
 <sup>ID: `turtle:custom_music_disc`</sup>  
 Custom Music Disc  
 <img src="https://github.com/user-attachments/assets/b9be922d-a5a9-4239-9252-96ed7b5d6c75" width="100" />  
-Custom Music Disc (Invalid)  
+Custom Music Disc (Unset)  
 <img src="https://github.com/user-attachments/assets/7e2bb85b-fcee-4af6-8d38-a4211131acb9" width="100" />
 
 ## Obtaining
