@@ -11,10 +11,10 @@ Crafting: 4x Disc Fragments, 4x Gold Ingot, 1x Diamond
 <img src="https://github.com/user-attachments/assets/4953cd22-be71-4420-a940-5873f65963f2" width="300" />
 
 ## Usage
-A music disc capable of playing [Note Block Studio](https://noteblock.studio/) songs.  
-Songs must be uploaded through discord using `/uploadnbs <file>`.  
-The [Note Block World](https://noteblock.world/) website contains many songs that you can upload.  
-Name a disc the name of an uploaded song using an anvil to select the respective song.  
+A music disc capable of playing custom [Note Block Studio](https://noteblock.studio/) songs.  
+Songs must be uploaded through discord using the command `/uploadnbs <file>`.  
+Name a Custom Music Disc the exact name of an uploaded song using an anvil to link it to the respective song. Then, simply play the disc in a jukebox to hear the song!  
 The in-game command `/nbs list [page]` can be used to view all uploaded songs.  
+The [Note Block World](https://noteblock.world/) website contains many songs that you can upload.  
 
 
