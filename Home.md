@@ -1,4 +1,4 @@
-Welcome to the TurtleRealmSMP-scripts wiki!
+Welcome to the TurtleRealmSMP wiki!
 
 Use the sidebar to select a page to view.
 
