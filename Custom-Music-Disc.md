@@ -7,7 +7,7 @@ Custom Music Disc (Unset)
 <img src="https://github.com/user-attachments/assets/7e2bb85b-fcee-4af6-8d38-a4211131acb9" width="100" />
 
 ## Obtaining
-Crafting: 4x Disc Fragments, 4x Gold Ingot, 1x Diamond  
+Crafting: 4x [Disc Fragment](https://github.com/ChicknTurtle/TurtleRealmSMP-scripts/wiki/Disc-Fragment), 4x Gold Ingot, 1x Diamond  
 <img src="https://github.com/user-attachments/assets/4953cd22-be71-4420-a940-5873f65963f2" width="300" />
 
 ## Usage
