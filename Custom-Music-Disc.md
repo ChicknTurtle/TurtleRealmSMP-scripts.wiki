@@ -15,6 +15,6 @@ A music disc capable of playing custom [Note Block Studio](https://noteblock.stu
 Songs must be uploaded through discord using the command `/uploadnbs <file>`.  
 Name a Custom Music Disc the exact name of an uploaded song using an anvil to link it to the respective song. Then, simply play the disc in a jukebox to hear the song!  
 The in-game command `/nbs list [page]` can be used to view all uploaded songs.  
-The [Note Block World](https://noteblock.world/) website contains many songs that you can upload.  
+The [Note Block World](https://noteblock.world/) website contains many songs that you can upload. You can use [this website](https://nbw.flwc.cc/) to search for songs on Note Block World.  
 
 
