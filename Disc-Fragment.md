@@ -1,7 +1,7 @@
 ## Disc Fragment
 <sup>ID: `minecraft:disc_fragment_5`</sup>  
 This item replaces the vanilla [Disc Fragment](https://minecraft.wiki/w/Disc_Fragment).  
-Standard music discs can no longer be gotten from creepers or chests. Rarer discs like [Pigstep](https://minecraft.wiki/w/Music_Disc_Pigstep) are unchanged.
+Standard music discs can no longer be obtained from creepers or chests. Rarer discs such as [Pigstep](https://minecraft.wiki/w/Music_Disc_Pigstep) are unchanged.
 
 Disc Fragment  
 <img src="https://github.com/user-attachments/assets/8d618ff9-41fc-4934-bf0a-5bbf99facbcc" width="100" />
