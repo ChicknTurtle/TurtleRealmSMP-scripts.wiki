@@ -8,9 +8,12 @@ Crafting: 2x String, 6x [Ravager Hide](https://github.com/ChicknTurtle/TurtleRea
 <img src="https://github.com/user-attachments/assets/36d8bd85-68f8-4c42-92f7-98b9940555c7" width="300" />
 
 ## Usage
-Can pick up and transport certain mobs, as well as be used as a normal bundle.  
-**Mobs that can be picked up:** allay, armadillo, bat, bee, cat, chicken, cow, dolphin, fox, frog, goat, mooshroom, ocelot, panda, parrot, pig, polar bear, rabbit, sheep, strider, villager, wolf  
-**Mobs that can only be picked up when a baby:** camel, donkey, hoglin, horse, mule, sniffer, turtle
+Can pick up and transport most mobs, as well as be used as a normal bundle.  
+Mobs cannot be picked up while they are targeting/attacking something.  
+
+**List of mobs that can be picked up:** Allay, Armadillo, Bat, Bee, Blaze, Bogged, Breeze, Cat, Cave Spider, Chicken, Cod, Cow, Creeper, Dolphin, Drowned, Endermite, Evoker, Fox, Frog, Glow Squid, Goat, Guardian, Husk, Magma Cube, Mooshroom, Ocelot, Parrot, Phantom, Pig, Piglin, Piglin Brute, Pillager, Polar Bear, Pufferfish, Rabbit, Salmon, Sheep, Silverfish, Skeleton, Slime, Snow Golem, Spider, Squid, Stray, Strider, Tadpole, Tropical Fish, Vex, Villager, Vindicator, Witch, Wither Skeleton, Wolf, Zombie, Zombie Villager, Zombified Piglin  
+
+**List of mobs that can only be picked up when a baby:** Camel, Donkey, Happy Ghast, Hoglin, Horse, Llama, Mule, Panda, Sniffer, Trader Llama, Turtle, Zoglin
 
 **Related Advancements:** Kidnapping
 
