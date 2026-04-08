@@ -38,9 +38,5 @@ Crafting ingredient for [Music Disc otherside](https://minecraft.wiki/w/Music_Di
 <img src="https://github.com/user-attachments/assets/f94b2030-f425-4c61-b6ee-a458270de7a3" width="300"/>  
 Crafting ingredient for [Music Disc 5](https://minecraft.wiki/w/Music_Disc_5)  
 <img src="https://github.com/user-attachments/assets/acd4ebf1-0e76-4d58-9fb9-ec0c7e27195a" width="300"/>  
-Crafting ingredient for Music Disc Megalovania  
-<img src="https://github.com/user-attachments/assets/7933f332-23c4-4289-946d-63f0b8ee130e" width="300"/>  
-Crafting ingredient for Music Disc Fly Octo Fly  
-<img src="https://github.com/user-attachments/assets/609e1b56-4d92-43e1-a1db-3d5eff8df154" width="300"/>  
 Crafting ingredient for [Custom Music Disc](https://github.com/ChicknTurtle/TurtleRealmSMP-scripts/wiki/Custom-Music-Disc)  
 <img src="https://github.com/user-attachments/assets/513bbb2e-4f97-4eda-b102-836ce959ea6e" width="300"/>  
