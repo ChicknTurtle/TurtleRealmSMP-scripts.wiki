@@ -6,6 +6,7 @@ Created and coded by [ChicknTurtle](https://github.com/ChicknTurtle)
 
 ### 📦 Assets
 [Create mod](https://createmod.net/): Textures for the items: Filter, Experience Nugget, Copper Nugget, Crushed Ores. Some recipes for the item processing system.  
+[bebebea_loste](https://modrinth.com/user/bebebea_loste): Ender pearl texture used in the open chorium case texture.  
 
 ### 🔌 Plugins
 [Skript](https://github.com/SkriptLang/Skript): What the majority of the server is coded in.  
