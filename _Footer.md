@@ -1,1 +1,1 @@
-⚠️ **This wiki is a work-in-progress and very unfinished**
+⚠️ **This wiki is a work-in-progress and may be outdated**
