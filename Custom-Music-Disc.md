@@ -15,8 +15,8 @@ Crafting: 4x [Disc Fragment](https://github.com/ChicknTurtle/TurtleRealmSMP-scri
 Upload songs through discord using the command `/uploadnbs <file>`.  
 Use the in-game commands `/nbs list [page]` or `/nbs apply <song>` to apply songs to discs.  
 You can also rename a disc to the name of a song in an anvil to apply the respective song.  
-Play the disc in a jukebox to listen to its applied song!  
-The [Note Block World](https://noteblock.world/) website contains many songs that you can upload. You can use [this website](https://nbw.flwc.cc/) to search for songs on Note Block World.  
+Play the disc in a jukebox to listen to its applied song.  
+You can discover songs on the [Note Block World](https://noteblock.world/) website!  
 
 **Related Advancements:** Personal Playlist, Record Setter
 
